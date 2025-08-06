@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enhanced HTML5 Form Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    fieldset {
+      margin-bottom: 20px;
+      padding: 15px;
+      border: 1px solid #ccc;
+    }
+    legend {
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+    }
+    table, th, td {
+      border: 1px solid #000;
+      border-collapse: collapse;
+      padding: 8px;
+    }
+    table {
+      width: 100%;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5 Advanced Elements and Form</h1>
+    <p>This page demonstrates advanced HTML5 features including lists, tables, media, and forms with native validation.</p>
+  </header>
+
+  <!-- Section: Lists -->
+  <section>
+    <h2>Popular Web Development Technologies</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>Python</li>
+      <li>React</li>
+    </ul>
+
+    <h3>Steps to Submit This Assignment:</h3>
+    <ol>
+      <li>Finish coding your HTML page</li>
+      <li>Validate the HTML using built-in browser tools</li>
+      <li>Test the form by submitting invalid and valid input</li>
+      <li>Save the file as <code>enhanced-form.html</code></li>
+      <li>Submit your assignment</li>
+    </ol>
+  </section>
+
+  <!-- Section: Table -->
+  <section>
+    <h2>Course Schedule</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Day</th>
+          <th>Topic</th>
+          <th>Duration</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td>HTML Basics</td>
+          <td>2 hours</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Forms and Tables</td>
+          <td>3 hours</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Media and Validation</td>
+          <td>2 hours</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Section: Media -->
+  <section>
+    <h2>Media Examples</h2>
+
+    <h3>Sample Image</h3>
+    <img src="./pexels-larissafarber-32682886.jpg" alt=""C:\Users\ReerGlobal\Downloads\pexels-larissafarber-32682886.jpg"" width="400">
+
+    <h3>Audio Clip</h3>
+    <audio controls>
+      <source src="./WhatsApp Audio 2025-08-06 at 23.01.37_a493de1b.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <h3>Video Clip</h3>
+    <video width="400" controls>
+      <source src="./WhatsApp Video 2025-08-06 at 23.00.03_85f4bbe2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Section: Form -->
+  <section>
+    <h2>Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+
+      <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="3">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0712345678" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Setup</legend>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required minlength="5" maxlength="15">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required minlength="6">
+
+        <label for="confirm_password">Confirm Password:</label>
+        <input type="password" id="confirm_password" name="confirm_password" required minlength="6">
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+          <option value="">--Select Country--</option>
+          <option value="kenya">Kenya</option>
+          <option value="uganda">Uganda</option>
+          <option value="tanzania">Tanzania</option>
+        </select>
+
+        <label>
+          <input type="checkbox" name="subscribe" value="yes"> Subscribe to our newsletter
+        </label>
+
+        <label for="bio">Short Bio:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..." minlength="10"></textarea>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Advanced HTML5 Assignment. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
